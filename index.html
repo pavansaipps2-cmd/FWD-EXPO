@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Feedback Collection Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Customer Feedback Form</h2>
+
+        <form onsubmit="return validateForm()">
+
+            <input type="text" id="name" placeholder="Enter Name" required>
+
+            <input type="email" id="email" placeholder="Enter Email (@gmail.com or @klh.edu.in)" required>
+
+            <select id="rating" required>
+                <option value="">Select Rating</option>
+                <option value="1">1 - Poor</option>
+                <option value="2">2 - Average</option>
+                <option value="3">3 - Good</option>
+                <option value="4">4 - Very Good</option>
+                <option value="5">5 - Excellent</option>
+            </select>
+
+            <textarea placeholder="Enter Comments"></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+        <h3 id="output" class="message"></h3>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
